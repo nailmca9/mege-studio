@@ -46,7 +46,7 @@ export function Navbar() {
             : 'bg-transparent'
         }`}
       >
-        <nav className="container-px flex h-16 items-center justify-between lg:h-20">
+        <nav className="container-px flex lg:grid lg:grid-cols-[1fr_auto_1fr] h-16 items-center lg:h-20">
           {/* Left: desktop nav */}
           <div className="hidden lg:flex flex-1 items-center gap-1">
             {NAV_ITEMS.slice(0, 4).map((item) => (
@@ -62,7 +62,7 @@ export function Navbar() {
           {/* Center: logo */}
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="absolute left-1/2 -translate-x-1/2"
+            className="hidden lg:block justify-self-center"
             aria-label="MEGE Studio home"
           >
             <Logo />
